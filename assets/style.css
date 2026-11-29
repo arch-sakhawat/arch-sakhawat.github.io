@@ -2534,6 +2534,7 @@ button::-moz-selection, label::-moz-selection {
             transition: all 0.25s ease;
         }
         .bento-cell:hover .bento-icon-frame {
+            background: var(--accent-crimson-bright);
             border-color: var(--accent-crimson-bright);
             box-shadow: 0 0 16px var(--accent-crimson-glow);
             transform: scale(1.05);
